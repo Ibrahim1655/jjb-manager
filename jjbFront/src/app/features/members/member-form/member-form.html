@@ -1,0 +1,30 @@
+<div class="example-container">
+  <form [formGroup]="memberForm" (ngSubmit)="onSubmit()">
+    <mat-form-field>
+      <mat-label>Entrez votre prénom</mat-label>
+      <input matInput placeholder="John" formControlName="firstName" required />
+    </mat-form-field>
+
+    <mat-form-field>
+      <mat-label>Entrez votre nom</mat-label>
+      <input matInput placeholder="Doe" formControlName="lastName" required />
+    </mat-form-field>
+
+    <mat-form-field>
+      <mat-label>Entrez votre email</mat-label>
+      <input matInput placeholder="Johndoe@gmail.com" formControlName="email" required />
+    </mat-form-field>
+
+    <mat-form-field>
+      <mat-label>Ceinture</mat-label>
+      <select matNativeControl formControlName="belt">
+        <option value="WHITE">Blanche</option>
+        <option value="BLUE">Bleue</option>
+        <option value="PURPLE">Violette</option>
+        <option value="BROWN">Marron</option>
+        <option value="BLACK">Noire</option>
+      </select>
+    </mat-form-field>
+    <button mat-raised-button type="submit">Créer</button>
+  </form>
+</div>

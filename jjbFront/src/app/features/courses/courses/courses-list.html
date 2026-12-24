@@ -1,0 +1,20 @@
+<table>
+  <thead>
+    <tr>
+      <th>Titre</th>
+      <th>Heure</th>
+      <th>Capacité</th>
+      <th>Places restantes</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (course of courses(); track course.id) {
+      <tr>
+        <td>{{ course.title }}</td>
+        <td>{{ course.startsAt | date: 'dd/MM/yyyy HH:mm' }}</td>
+        <td>{{ course.capacity }}</td>
+        <td>{{ course.remainingSpot }}</td>
+      </tr>
+    }
+  </tbody>
+</table>
