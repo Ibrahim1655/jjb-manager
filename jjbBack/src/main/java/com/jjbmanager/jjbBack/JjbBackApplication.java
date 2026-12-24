@@ -16,6 +16,7 @@ public class JjbBackApplication {
 	@Bean
 	public Clock clock() {
 		return Clock.systemDefaultZone();
+		
 	}
 
 }
