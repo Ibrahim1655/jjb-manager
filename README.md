@@ -2,7 +2,7 @@
 
 API REST de gestion d'un club de jiu-jitsu brésilien, en **Java 21** et **Spring Boot 4.2** : membres, cours et réservations, avec leurs règles métier.
 
-Projet personnel en cours de développement. Le back est dans [`jjbBack/`](jjbBack/), l'interface web est à venir.
+Projet personnel en cours de développement. Le back est dans [`jjbBack/`](jjbBack/), l'interface web en **Angular 20** (en cours) est dans [`jjbFront/`](jjbFront/).
 
 ## Fonctionnalités
 
@@ -43,6 +43,16 @@ Lancer les tests :
 ```bash
 ./mvnw test
 ```
+
+Lancer l'interface web, dans un second terminal (Node.js requis, le back doit tourner) :
+
+```bash
+cd jjb-manager/jjbFront
+npm install
+npm start
+```
+
+Interface : http://localhost:4200/members
 
 ## API
 
