@@ -11,7 +11,7 @@ Prérequis : Java 21+
 ./mvnw spring-boot:run
 ```
 
-Swagger disponible sur : http://localhost:8080/swagger-ui.html
+Swagger disponible sur : http://localhost:8080/api/swagger-ui.html
 
 Base de données H2 en mémoire — aucune installation requise.  
 Des données de démonstration sont insérées au démarrage (un membre et un cours).
@@ -30,13 +30,13 @@ src/main/java/com/jjbmanager/jjbBack/
 
 | Méthode | Route                      | Description                          |
 |---------|----------------------------|--------------------------------------|
-| POST    | /members                   | Créer un membre                      |
-| GET     | /members                   | Lister tous les membres              |
-| POST    | /courses                   | Créer un cours                       |
-| GET     | /courses                   | Lister tous les cours                |
-| GET     | /courses/{id}              | Détail d'un cours (places restantes) |
-| POST    | /courses/{id}/bookings     | Réserver un cours                    |
-| POST    | /bookings/{id}/cancel      | Annuler une réservation              |
+| POST    | /api/members               | Créer un membre                      |
+| GET     | /api/members               | Lister tous les membres              |
+| POST    | /api/courses               | Créer un cours                       |
+| GET     | /api/courses               | Lister tous les cours                |
+| GET     | /api/courses/{id}          | Détail d'un cours (places restantes) |
+| POST    | /api/courses/{id}/bookings | Réserver un cours                    |
+| POST    | /api/bookings/{id}/cancel  | Annuler une réservation              |
 
 ## Règles métier
 
@@ -60,7 +60,7 @@ Chaque règle est couverte par un test unitaire JUnit 5 / Mockito.
 
 **Créer un membre**
 ```http
-POST /members
+POST /api/members
 Content-Type: application/json
 
 {
@@ -73,7 +73,7 @@ Content-Type: application/json
 
 **Créer un cours**
 ```http
-POST /courses
+POST /api/courses
 Content-Type: application/json
 
 {
@@ -85,7 +85,7 @@ Content-Type: application/json
 
 **Réserver un cours**
 ```http
-POST /courses/1/bookings
+POST /api/courses/1/bookings
 Content-Type: application/json
 
 {
@@ -95,7 +95,7 @@ Content-Type: application/json
 
 **Annuler une réservation**
 ```http
-POST /bookings/1/cancel
+POST /api/bookings/1/cancel
 ```
 
 ## Stack technique

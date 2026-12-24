@@ -36,7 +36,7 @@ cd jjb-manager/jjbBack
 ./mvnw spring-boot:run
 ```
 
-Swagger UI : http://localhost:8080/swagger-ui.html
+Swagger UI : http://localhost:8080/api/swagger-ui.html
 
 Lancer les tests :
 
@@ -58,10 +58,10 @@ Interface : http://localhost:4200/members
 
 | Méthode | Route | Rôle |
 | --- | --- | --- |
-| GET, POST | `/members` | Lister, créer un membre |
-| GET, POST | `/courses` | Lister, créer un cours |
-| GET | `/courses/{id}` | Détail d'un cours et places restantes |
-| POST | `/courses/{id}/bookings` | Réserver un cours |
-| POST | `/bookings/{id}/cancel` | Annuler une réservation |
+| GET, POST | `/api/members` | Lister, créer un membre |
+| GET, POST | `/api/courses` | Lister, créer un cours |
+| GET | `/api/courses/{id}` | Détail d'un cours et places restantes |
+| POST | `/api/courses/{id}/bookings` | Réserver un cours |
+| POST | `/api/bookings/{id}/cancel` | Annuler une réservation |
 
 Des exemples de requêtes sont dans le [README du back](jjbBack/README.MD).
